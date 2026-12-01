@@ -151,7 +151,8 @@ const MachineSizePopover = ({ children, size, ...props }) => (
 
 
 export const MachineSizeLink = ({ sizes, size }) => {
-    const sizeId = size ? size.id : ""
+    const sizeId = size ?
+        (typeof(size) === "string") ? size : size.id : ""
     const _size = get(sizes.data, sizeId);
     if( _size ) {
         return (
