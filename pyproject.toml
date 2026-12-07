@@ -60,7 +60,7 @@ dev = [
     "pytest-django>=4.14.0",
     "pytest-cov>=7.1.0",
     "pytest-mock>=3.17.0",
-    "diff-cover>=11.0.4",
+    "diff-cover>=11.0.5",
 ]
 
 # We use hatchling instead of uv's own build backend because UV does not have a way to dynamically get the version from git.
