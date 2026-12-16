@@ -2852,8 +2852,8 @@ __metadata:
     tslib: "npm:2"
     vm-browserify: "npm:^1.1.2"
     webpack: "npm:^5.113.0"
-    webpack-cli: "npm:^7.3.2"
-    webpack-dev-server: "npm:^6.2.0"
+    webpack-cli: "npm:^7.3.3"
+    webpack-dev-server: "npm:^6.2.1"
     webpack-merge: "npm:^6.0.1"
   languageName: unknown
   linkType: soft
@@ -7716,9 +7716,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"webpack-cli@npm:^7.3.2":
-  version: 7.3.2
-  resolution: "webpack-cli@npm:7.3.2"
+"webpack-cli@npm:^7.3.3":
+  version: 7.3.3
+  resolution: "webpack-cli@npm:7.3.3"
   dependencies:
     "@discoveryjs/json-ext": "npm:^1.1.0"
     commander: "npm:^14.0.3"
@@ -7749,13 +7749,13 @@ __metadata:
       optional: true
   bin:
     webpack-cli: bin/cli.js
-  checksum: 10c0/40120cec0a037718a69d5bbb405b4db3fc9cec7f4cc8670204754df7410ec4866a898d674ef916feedf06d1488792a2cd06ed373c8f22123df9b8322f6231c91
+  checksum: 10c0/97cc3257ea9232775578df6210e1af524938f71a09deb3ab67e1d46987511faad3ede9ff1456a1088d1509414991dc412883f5021763f3c1f2be2f3d8047e514
   languageName: node
   linkType: hard
 
-"webpack-dev-middleware@npm:^8.7.1":
-  version: 8.7.3
-  resolution: "webpack-dev-middleware@npm:8.7.3"
+"webpack-dev-middleware@npm:^8.7.3":
+  version: 8.7.4
+  resolution: "webpack-dev-middleware@npm:8.7.4"
   dependencies:
     memfs: "npm:^4.68.2"
     mime-db: "npm:^1.54.0"
@@ -7769,13 +7769,13 @@ __metadata:
   peerDependenciesMeta:
     webpack:
       optional: true
-  checksum: 10c0/0c66036d7781e48fdec40fd67d6a95dbd0004c145836e94f93c49fe89a9e909f1101d94b0e820f457e05219fc2c21561f6737ef4bb2e7020a4fe365e57b3c555
+  checksum: 10c0/70605c1f3736456d32018871da06f3b7c17adef7c2f16532edbc8438c7e34027094277f78f693e35f2fe9a2c6f59d088ff24ee49a3632f56af3239a3dec21079
   languageName: node
   linkType: hard
 
-"webpack-dev-server@npm:^6.2.0":
-  version: 6.2.0
-  resolution: "webpack-dev-server@npm:6.2.0"
+"webpack-dev-server@npm:^6.2.1":
+  version: 6.2.1
+  resolution: "webpack-dev-server@npm:6.2.1"
   dependencies:
     "@types/bonjour": "npm:^3.5.13"
     "@types/connect-history-api-fallback": "npm:^1.5.4"
@@ -7795,11 +7795,12 @@ __metadata:
     launch-editor: "npm:^2.14.2"
     open: "npm:^11.0.4"
     p-retry: "npm:^9.0.0"
+    parseurl: "npm:^1.3.3"
     schema-utils: "npm:^4.8.6"
     selfsigned: "npm:^5.5.0"
     serve-index: "npm:^1.9.2"
     tinyglobby: "npm:^0.2.17"
-    webpack-dev-middleware: "npm:^8.7.1"
+    webpack-dev-middleware: "npm:^8.7.3"
     ws: "npm:^8.23.1"
   peerDependencies:
     webpack: ^5.101.0
@@ -7810,7 +7811,7 @@ __metadata:
       optional: true
   bin:
     webpack-dev-server: bin/webpack-dev-server.js
-  checksum: 10c0/1c8fa802c08765d5ad68a5c303f93f2417b9a085f5fc2f41ee7f4a50fa98a1ce03360a6a69b8874292f57ad5086b80d80708c14e7426d1e933a402d17e0a5038
+  checksum: 10c0/af4ae694850daba38b210fd770a0daed8f8ec74db10470bb4f5b191c337520743f382de9d91cf21ff29904758d624b2252d5ec9724e81338ff4d0b3f8fe63fed
   languageName: node
   linkType: hard
 
