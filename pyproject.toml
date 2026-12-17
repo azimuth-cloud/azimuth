@@ -38,7 +38,9 @@ dependencies = [
 
 [tool.uv]
 exclude-newer = "7 days"
-exclude-newer-package = { certifi = false }
+[tool.uv.exclude-newer-package]
+easykube = false
+easysemver = false
 
 [tool.uv.sources]
 django-flexi-settings = { git = "https://github.com/cedadev/django-flexi-settings.git" }

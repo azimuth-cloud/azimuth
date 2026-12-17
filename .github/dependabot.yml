@@ -25,8 +25,9 @@ updates:
   - package-ecosystem: uv
     directory: "/"
     schedule:
-      # Check for new versions daily
-      interval: daily
+      # Check for new versions weekly
+      interval: weekly
+      day: monday
     groups:
       pip-updates:
         patterns: ["*"]
@@ -44,8 +45,9 @@ updates:
   - package-ecosystem: npm
     directory: "/ui"
     schedule:
-      # Check for new versions daily
-      interval: daily
+      # Check for new versions weekly
+      interval: weekly
+      day: monday
     groups:
       npm-updates:
         patterns: ["*"]
