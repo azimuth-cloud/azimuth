@@ -18,7 +18,7 @@ dependencies = [
     "certifi>=2026.11.20",
     "cryptography>=51.0.1",
     "djangorestframework>=3.18.3",
-    "docutils>=0.23.1",
+    "docutils>=0.23.2",
     "easykube>=0.7.0",
     "easysemver>=0.2.0",
     "httpx>=0.29.0",
@@ -50,14 +50,14 @@ rackit = { git = "https://github.com/stackhpc/rackit.git" }
 
 [dependency-groups]
 dev = [
-    "ruff>=0.17.7,<0.18",
+    "ruff>=0.17.8,<0.18",
     "coverage>=7.18.0",
     "codespell>=2.4.3",
     "autopep8>=2.3.2",
-    "mypy>=2.4.1",
-    "types-pyyaml>=6.0.12.20261206",
-    "tox>=4.69.0",
-    "tox-uv>=1.39.2",
+    "mypy>=2.5.0",
+    "types-pyyaml>=6.0.12.20261220",
+    "tox>=4.71.1",
+    "tox-uv>=1.40.1",
     "pytest>=9.2.0",
     "pytest-django>=4.14.0",
     "pytest-cov>=7.1.0",
